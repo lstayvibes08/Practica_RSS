@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+        <title>Universo Web</title>
+        <link>https://universoweb.blogspot.com/</link>
+        <description>Blog dedicado a las novedades sobre tecnología, desarrollo web y lenguajes de marcas.</description>
+
+        <item>
+            <title>CSS Wrapped 2026: nuevas funciones de CSS y HTML</title>
+            <link>https://developer.chrome.com/blog/css-wrapped-2026</link>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
+            <description>Google presenta las novedades de CSS y HTML que han llegado a Chrome durante 2026, incluyendo nuevas funciones para mejorar el desarrollo de páginas web.</description>
+            <guid>https://developer.chrome.com/blog/css-wrapped-2026</guid>
+        </item>
+
+        <item>
+            <title>Qwik 2.0 introduce mejoras en la reactividad y la carga de páginas web</title>
+            <link>https://www.infoq.com/HTML/news/</link>
+            <pubDate>Wed, 02 Dec 2026 13:00:00 +0100</pubDate>
+            <description>Qwik presenta su versión 2.0, que incorpora mejoras para actualizar el contenido de las páginas web y cargar información de forma más eficiente.</description>
+            <guid>https://www.infoq.com/HTML/news/</guid>
+        </item>
+    </channel>
+</rss>

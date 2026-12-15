@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Universo Web</title>
+
+    <!-- Detección automática del feed RSS -->
+    <link rel="alternate"
+          type="application/rss+xml"
+          title="Universo Web RSS"
+          href="URL_COMPLETA_DE_TU_FEED">
+</head>
+
+<body>
+    <h1>Bienvenidos a Universo Web</h1>
+
+    <p>
+        Universo Web es un blog dedicado a las novedades sobre tecnología,
+        desarrollo web y lenguajes de marcas.
+    </p>
+
+    <h2>¿Qué es RSS?</h2>
+
+    <p>
+        RSS es un formato que permite recibir las novedades de una página web
+        sin tener que visitarla constantemente. Suscribirse permite consultar
+        las últimas noticias desde un agregador de contenidos.
+    </p>
+
+    <!-- Enlace para suscribirse -->
+    <p>
+        <a href="URL_COMPLETA_DE_TU_FEED">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Feed-icon.svg"
+                 alt="Icono RSS"
+                 width="32">
+            Suscríbete a nuestro RSS
+        </a>
+    </p>
+
+    <h2>Últimas noticias</h2>
+
+    <!-- Contenedor de noticias -->
+    <div id="contenedor-noticias"></div>
+
+    <!-- Cargar noticias del archivo RSS -->
+    <script>
+        fetch('feed.xml')
+            .then(response => response.text())
+            .then(datos => {
+                let parser = new DOMParser();
+                let xml = parser.parseFromString(datos, "text/xml");
+
+                let noticias = xml.querySelectorAll("item");
+                let contenedor = document.getElementById("contenedor-noticias");
+
+                noticias.forEach(noticia => {
+                    let titulo = noticia.querySelector("title").textContent;
+                    let descripcion = noticia.querySelector("description").textContent;
+                    let enlace = noticia.querySelector("link").textContent;
+
+                    let articulo = document.createElement("div");
+                    let encabezado = document.createElement("h3");
+                    let texto = document.createElement("p");
+                    let enlaceNoticia = document.createElement("a");
+
+                    encabezado.textContent = titulo;
+                    texto.textContent = descripcion;
+                    enlaceNoticia.textContent = "Leer más";
+                    enlaceNoticia.href = enlace;
+
+                    articulo.appendChild(encabezado);
+                    articulo.appendChild(texto);
+                    articulo.appendChild(enlaceNoticia);
+
+                    contenedor.appendChild(articulo);
+                });
+            });
+    </script>
+
+</body>
+</html>
