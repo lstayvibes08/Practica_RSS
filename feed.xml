@@ -2,7 +2,7 @@
 <rss version="2.0">
     <channel>
         <title>Universo Web</title>
-        <link>https://universoweb.blogspot.com/</link>
+        <link>https://lstayvibes08.github.io/Practica_RSS/</link>
         <description>Blog dedicado a las novedades sobre tecnología, desarrollo web y lenguajes de marcas.</description>
 
         <item>
@@ -14,11 +14,11 @@
         </item>
 
         <item>
-            <title>Qwik 2.0 introduce mejoras en la reactividad y la carga de páginas web</title>
-            <link>https://www.infoq.com/HTML/news/</link>
+            <title>HTML en 2026: nuevas funciones que todo desarrollador web debería conocer</title>
+            <link>https://dev.to/sumit_sharma31/html-latest-updates-in-2026-new-features-every-web-developer-should-know-jk6</link>
             <pubDate>Wed, 02 Dec 2026 13:00:00 +0100</pubDate>
-            <description>Qwik presenta su versión 2.0, que incorpora mejoras para actualizar el contenido de las páginas web y cargar información de forma más eficiente.</description>
-            <guid>https://www.infoq.com/HTML/news/</guid>
+            <description>Un repaso a las últimas novedades del lenguaje de marcas HTML en 2026 y a cómo aprovechar las capacidades nativas del navegador para crear webs más rápidas y accesibles.</description>
+            <guid>https://dev.to/sumit_sharma31/html-latest-updates-in-2026-new-features-every-web-developer-should-know-jk6</guid>
         </item>
     </channel>
 </rss>
